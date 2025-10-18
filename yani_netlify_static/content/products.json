@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Auriculares Bluetooth P9 Plus",
+    "precio": 14999,
+    "descripcion": "Auriculares inalámbricos con excelente sonido.",
+    "imagen": "https://i.imgur.com/P9Plus.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Smartwatch X10",
+    "precio": 19999,
+    "descripcion": "Medidor de pasos, ritmo cardíaco y más.",
+    "imagen": "https://i.imgur.com/SmartX10.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Reloj Vincha Oryx",
+    "precio": 8999,
+    "descripcion": "Reloj cómodo y resistente.",
+    "imagen": "https://i.imgur.com/Oryx.jpg"
+  }
+]
